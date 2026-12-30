@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zulayxo Siz uchun ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+<div id="petals"></div>
+
+<section class="screen active" id="screen1">
+    <div class="glow"></div>
+    <p class="small">31 DEKABR 2026</p>
+    <h1 class="main-title">Zulayxo</h1>
+    <p class="subtitle">Siz uchun kichik bir syurpriz...</p>
+    <div class="heart">♥</div>
+    <button onclick="nextScreen(2)">Hikoyamizni boshlash →</button>
+</section>
+
+<section class="screen" id="screen2">
+    <p class="small">BIR CHIROYLI HIKOYA...</p>
+    <h1>Ba'zi insonlar<br>hayotga o‘zgacha ma'no beradi.</h1>
+    <div class="big-heart">♥</div>
+    <p class="subtitle">Siz ham shunday insonlardan birisiz.</p>
+    <button onclick="nextScreen(3)">Davom etish →</button>
+</section>
+
+<section class="screen" id="screen3">
+    <p class="small">SIZ UCHUN ATALGAN</p>
+    <div class="envelope" onclick="openLetter()">
+        <div class="envelope-flap"></div>
+        <div class="envelope-heart">♥</div>
+    </div>
+    <p class="subtitle" id="letterHint">Maktubni ochish uchun konvertni bosing</p>
+    <div id="letterText" class="letter">
+        Zulayxo, hayotimda borligingiz uchun rahmat.
+        Sizga doimo baxt, quvonch va chiroyli kunlar tilayman.
+        Yangi yilingiz muborak bo‘lsin! ❤️
+    </div>
+    <button id="nextLetter" onclick="nextScreen(4)" hidden>Yana bir syurpriz →</button>
+</section>
+
+<section class="screen" id="screen4">
+    <p class="small">YANGI YIL MO‘JIZASI</p>
+    <h1>Tilaklar osmoni</h1>
+    <div class="firework">✨</div>
+    <h2>2027-yil sizga<br>baxt olib kelsin!</h2>
+    <p class="subtitle">Har bir kuningiz tabassumga to‘la bo‘lsin.</p>
+    <button onclick="restartStory()">Qayta tomosha qilish ↻</button>
+    <p class="signature">Hurmat va samimiyat bilan ❤️</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
